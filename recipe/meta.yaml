@@ -3,7 +3,7 @@
 
 package:
   name: r-henna
-  version: {{ version|replace('-', '_') }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: ccc23cc09313b5d97e2bf0d36fe8092f1fa6de27210f3d6a91e0830ce3c4ee22
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
